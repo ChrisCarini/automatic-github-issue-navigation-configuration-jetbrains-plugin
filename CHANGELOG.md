@@ -7,7 +7,7 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.2.4 to 2026.3.0.1
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
