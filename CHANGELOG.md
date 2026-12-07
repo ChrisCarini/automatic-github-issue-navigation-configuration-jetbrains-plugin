@@ -7,8 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3.0.1 to 2026.3.1
-- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
@@ -17,6 +15,13 @@
 ### Fixed
 
 ### Security
+
+## [4.2.1] - 2026-12-07
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3.0.1 to 2026.3.1
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ## [4.2.0] - 2026-12-06
 
@@ -487,7 +492,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.2.0...HEAD
+[Unreleased]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.2.1...HEAD
+[4.2.1]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.2.0...v4.2.1
 [4.2.0]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.1.6...v4.2.0
 [4.1.6]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.1.5...v4.1.6
 [4.1.5]: https://github.com/ChrisCarini/automatic-github-issue-navigation-configuration-jetbrains-plugin/compare/v4.1.4...v4.1.5
